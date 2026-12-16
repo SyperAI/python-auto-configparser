@@ -12,3 +12,8 @@ dependencies = [
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/SyperAI/python-auto-configparser"
+Repository = "https://github.com/SyperAI/python-auto-configparser"
+Issues = "https://github.com/SyperAI/python-auto-configparser/issues"

@@ -3,7 +3,7 @@ A simple library created to simplify working with configparse in OOP format. Thi
 automatic creation of a configuration file if it is missing or creation of new fields if they are added.
 
 ## How to install?
-`pip install -U git+https://github.com/SyperAI/python-auto-configparser.git`
+`pip install -U auto-configparser`
 
 ## How to use?
 1. Create section classes which depends on pydantic `BaseModel`:
